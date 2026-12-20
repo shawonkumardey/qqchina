@@ -1,0 +1,502 @@
+I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header emblem, and footer branding from **CN Digital Hub** to **qqchina.cv** across your entire store.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qqchina.cv — Instant Chinese Digital Accounts & Verification</title>
+    <meta name="description" content="qqchina.cv — Instant QQ, WeChat, Pan Baidu, NetEase, and Weibo accounts & verification QR scans. Pay securely with USDT, USDC, Bitcoin, Ethereum, Litecoin, Tron, and BNB.">
+    <meta property="og:title" content="qqchina.cv — Instant Chinese Digital Accounts & Verification">
+    <meta property="og:description" content="Buy verified QQ, WeChat, Pan Baidu, NetEase, and Weibo accounts & QR scans directly on qqchina.cv.">
+    <meta property="og:url" content="https://qqchina.cv">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://qqchina.cv">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #060a13;
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+
+        .mesh-gradient {
+            background-image:
+                radial-gradient(at 10% 20%, rgba(56, 189, 248, 0.12) 0px, transparent 50%),
+                radial-gradient(at 90% 10%, rgba(99, 102, 241, 0.10) 0px, transparent 50%),
+                radial-gradient(at 50% 80%, rgba(16, 185, 129, 0.08) 0px, transparent 50%);
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            transition: transform 0.18s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.45);
+            box-shadow: 0 22px 45px -15px rgba(56, 189, 248, 0.22);
+        }
+
+        .card-rim {
+            position: absolute;
+            top: 0;
+            left: 12%;
+            right: 12%;
+            height: 2px;
+            border-radius: 9999px;
+            opacity: 0.9;
+        }
+
+        @keyframes float3D {
+            0%, 100% { transform: translateY(0) translateZ(40px); }
+            50% { transform: translateY(-7px) translateZ(55px); }
+        }
+
+        .animate-float-3d {
+            animation: float3D 4s ease-in-out infinite;
+        }
+
+        @keyframes scanLine {
+            0%, 100% { transform: translateY(-18px); opacity: 0.4; }
+            50% { transform: translateY(18px); opacity: 1; }
+        }
+
+        .scan-laser {
+            animation: scanLine 2.4s ease-in-out infinite;
+        }
+
+        .pay-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.45rem 0.85rem;
+            border-radius: 9999px;
+            background: rgba(15, 23, 42, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #e2e8f0;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .pay-badge:hover {
+            border-color: rgba(56, 189, 248, 0.4);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between mesh-gradient relative">
+
+    <!-- Top ambient glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[360px] bg-gradient-to-b from-sky-500/12 to-transparent blur-[120px] pointer-events-none"></div>
+
+    <!-- Clean Minimalist Header -->
+    <header class="border-b border-slate-800/70 bg-slate-950/60 sticky top-0 z-50 backdrop-blur-xl">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center">
+            <a href="https://qqchina.cv" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-400 via-cyan-400 to-indigo-500 p-[1.5px] shadow-lg shadow-sky-500/20">
+                    <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-extrabold text-base text-sky-400 tracking-tight">
+                        QQ
+                    </div>
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-lg tracking-wide text-white group-hover:text-sky-300 transition-colors">qqchina.cv</h1>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Products Showcase -->
+    <main class="max-w-6xl mx-auto px-3 sm:px-4 py-8 sm:py-12 flex-grow w-full relative z-10">
+        <!-- Adaptive Layout: 2-column mobile grid / Centered 5-over-2 PC showcase -->
+        <div id="product-grid" class="grid grid-cols-2 gap-3 sm:gap-5 lg:flex lg:flex-wrap lg:justify-center lg:gap-5">
+            <!-- Populated by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Footer with Official Coin Icons (No Network Parentheses) & Contact Telegram -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/60 backdrop-blur-xl py-7 px-4 relative z-10">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-5">
+            <!-- Coin Badges -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5">
+                <!-- USDT -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#26A17B"/>
+                        <path d="M17.9 17.9v-.003c-.11.008-.68.042-1.95.042-1.01 0-1.72-.03-1.97-.042v.004c-3.89-.17-6.79-.84-6.79-1.65 0-.81 2.9-1.48 6.79-1.65v2.63c.26.018.99.06 1.99.06 1.2 0 1.8-.05 1.93-.06v-2.63c3.88.17 6.77.84 6.77 1.65 0 .81-2.89 1.48-6.77 1.65zm0-3.57v-2.35h5.4V8.5H8.7v3.48h5.38v2.35c-4.38.2-7.68 1.07-7.68 2.11 0 1.04 3.3 1.91 7.68 2.11v7.55h3.82v-7.55c4.37-.2 7.66-1.07 7.66-2.11 0-1.04-3.29-1.91-7.66-2.11z" fill="#fff"/>
+                    </svg>
+                    USDT
+                </span>
+
+                <!-- USDC -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#2775CA"/>
+                        <path d="M20.4 18.4c0-2.1-1.3-2.9-3.9-3.2-1.8-.2-2.2-.7-2.2-1.5 0-.8.6-1.3 1.8-1.3 1.1 0 1.7.4 2 1.2.1.2.3.4.5.4h1.1c.3 0 .5-.2.5-.5v-.1c-.2-1.2-1.1-2.2-2.5-2.5V9.5c0-.3-.2-.5-.5-.5h-1c-.3 0-.5.2-.5.5v1.4c-1.8.3-3 1.4-3 3 0 2 1.2 2.8 3.8 3.1 1.7.2 2.3.6 2.3 1.6 0 .9-.8 1.5-2 1.5-1.5 0-2.1-.6-2.3-1.4-.1-.2-.3-.4-.5-.4h-1.2c-.3 0-.5.2-.5.5v.1c.3 1.4 1.2 2.4 2.9 2.7v1.5c0 .3.2.5.5.5h1c.3 0 .5-.2.5-.5v-1.5c1.9-.3 3.1-1.5 3.1-3.2z" fill="#fff"/>
+                    </svg>
+                    USDC
+                </span>
+
+                <!-- Bitcoin -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#F7931A"/>
+                        <path d="M21.4 14.2c.3-1.9-1.2-2.9-3.2-3.6l.6-2.6-1.6-.4-.6 2.5c-.4-.1-.8-.2-1.3-.3l.6-2.5-1.6-.4-.6 2.6c-.3-.1-.7-.2-1-.2l-2.2-.5-.4 1.7s1.2.3 1.1.3c.6.2.8.6.7 1l-.7 3c.1 0 .2.1.2.1h-.2l-1.1 4.2c-.1.2-.3.5-.7.4 0 0-1.1-.3-1.1-.3l-.8 1.8 2 .5c.4.1.8.2 1.1.3l-.7 2.6 1.6.4.6-2.6c.4.1.8.2 1.3.3l-.6 2.6 1.6.4.6-2.6c2.7.5 4.7.3 5.5-2.1.7-2 0-3.1-1.5-3.8 1-.3 1.8-1 2-2.4zm-3.6 5.1c-.5 2-3.8.9-4.9.6l.9-3.5c1.1.3 4.5.8 4 2.9zm.5-5.1c-.4 1.8-3.2.9-4.1.6l.8-3.2c.9.2 3.8.7 3.3 2.6z" fill="#fff"/>
+                    </svg>
+                    Bitcoin
+                </span>
+
+                <!-- Ethereum -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#627EEA"/>
+                        <path d="M16 6v7.4l6.3 2.8L16 6z" fill="#fff" fill-opacity="0.7"/>
+                        <path d="M16 6L9.7 16.2l6.3-2.8V6z" fill="#fff"/>
+                        <path d="M16 21v5l6.3-8.7L16 21z" fill="#fff" fill-opacity="0.7"/>
+                        <path d="M16 26v-5l-6.3-3.7L16 26z" fill="#fff"/>
+                        <path d="M16 19.8l6.3-3.6L16 13.4v6.4z" fill="#fff" fill-opacity="0.4"/>
+                        <path d="M9.7 16.2L16 19.8v-6.4l-6.3 2.8z" fill="#fff" fill-opacity="0.75"/>
+                    </svg>
+                    Ethereum
+                </span>
+
+                <!-- Litecoin -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#345D9D"/>
+                        <path d="M11.6 22.8l1.2-4.6-2 .7.5-1.9 2-.7 2.2-8.3h3.6l-1.9 7 2-.7-.5 1.9-2 .7-1.1 4h6.6l-.8 2.9H11.6z" fill="#fff"/>
+                    </svg>
+                    Litecoin
+                </span>
+
+                <!-- Tron -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#EF0027"/>
+                        <path d="M8.5 9.2l13.9 2.6 2.1 2.2-8.9 10.8L8.5 9.2zm2.2 1.8l5 10.8 6.4-7.8-11.4-3zm10.4 1.9l-2.6 2.2 4.3-.6-1.7-1.6z" fill="#fff"/>
+                    </svg>
+                    Tron
+                </span>
+
+                <!-- BNB -->
+                <span class="pay-badge">
+                    <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
+                        <circle cx="16" cy="16" r="16" fill="#F3BA2F"/>
+                        <path d="M12.1 14.3L16 10.4l3.9 3.9 2.3-2.3L16 5.8 9.8 12l2.3 2.3zm-4 1.7l2.3-2.3 2.3 2.3-2.3 2.3L8.1 16zm4 1.7L16 21.6l3.9-3.9 2.3 2.3-6.2 6.2-6.2-6.2 2.3-2.3zm9.5-1.7l2.3-2.3 2.3 2.3-2.3 2.3-2.3-2.3zM18.3 16L16 13.7 13.7 16 16 18.3 18.3 16z" fill="#fff"/>
+                    </svg>
+                    BNB
+                </span>
+            </div>
+
+            <!-- Brand Copyright & Contact Telegram Button -->
+            <div class="flex items-center gap-4 shrink-0">
+                <span class="text-xs text-slate-500 font-semibold">© 2026 qqchina.cv</span>
+                <a href="https://t.me/ResidentialHost" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white text-xs font-extrabold tracking-wide shadow-lg shadow-sky-500/20 transition transform active:scale-95">
+                    <i class="fa-brands fa-telegram text-sm"></i>
+                    Contact Telegram
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const TELEGRAM_USERNAME = "ResidentialHost";
+        const SITE_DOMAIN = "qqchina.cv";
+
+        const products = [
+            {
+                id: 1,
+                shortTitle: "QQ",
+                name: "QQ Account",
+                basePrice: 30,
+                rimGradient: "linear-gradient(90deg, transparent, #38bdf8, transparent)",
+                cardGlow: "from-sky-500/20 via-blue-600/10 to-transparent",
+                btnClass: "from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 shadow-sky-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.55)]">
+                        <defs>
+                            <radialGradient id="qqBody" cx="35%" cy="25%" r="75%">
+                                <stop offset="0%" stop-color="#3b4252"/>
+                                <stop offset="65%" stop-color="#171b26"/>
+                                <stop offset="100%" stop-color="#0b0e14"/>
+                            </radialGradient>
+                            <radialGradient id="qqBelly" cx="50%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="100%" stop-color="#cbd5e1"/>
+                            </radialGradient>
+                            <linearGradient id="qqScarf" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#ff4d4d"/>
+                                <stop offset="100%" stop-color="#b91c1c"/>
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="44" cy="102" rx="15" ry="7" fill="#f59e0b"/>
+                        <ellipse cx="76" cy="102" rx="15" ry="7" fill="#f59e0b"/>
+                        <ellipse cx="60" cy="62" rx="34" ry="40" fill="url(#qqBody)"/>
+                        <ellipse cx="60" cy="68" rx="24" ry="27" fill="url(#qqBelly)"/>
+                        <ellipse cx="49" cy="41" rx="6.5" ry="9" fill="#fff"/>
+                        <ellipse cx="71" cy="41" rx="6.5" ry="9" fill="#fff"/>
+                        <ellipse cx="50" cy="42" rx="3.5" ry="5.5" fill="#0f172a"/>
+                        <ellipse cx="70" cy="42" rx="3.5" ry="5.5" fill="#0f172a"/>
+                        <circle cx="51.5" cy="39.5" r="1.6" fill="#fff"/>
+                        <circle cx="71.5" cy="39.5" r="1.6" fill="#fff"/>
+                        <path d="M27,54 Q60,72 93,54 Q95,62 90,67 Q60,84 30,67 Z" fill="url(#qqScarf)"/>
+                        <path d="M36,64 L49,68 L41,92 L29,85 Z" fill="#dc2626"/>
+                        <path d="M47,50 Q60,41 73,50 Q60,59 47,50 Z" fill="#f59e0b"/>
+                    </svg>
+                `
+            },
+            {
+                id: 2,
+                shortTitle: "WeChat",
+                name: "WeChat Verified Account",
+                basePrice: 20,
+                rimGradient: "linear-gradient(90deg, transparent, #34d399, transparent)",
+                cardGlow: "from-emerald-500/20 via-teal-600/10 to-transparent",
+                btnClass: "from-emerald-500 to-green-600 hover:from-emerald-400 hover:to-green-500 shadow-emerald-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]">
+                        <defs>
+                            <linearGradient id="wcGreen" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#34d399"/>
+                                <stop offset="100%" stop-color="#059669"/>
+                            </linearGradient>
+                            <linearGradient id="wcWhite" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="100%" stop-color="#d1fae5"/>
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="49" cy="48" rx="33" ry="27" fill="url(#wcGreen)"/>
+                        <path d="M27,68 L18,80 L36,74 Z" fill="#059669"/>
+                        <circle cx="38" cy="42" r="4" fill="#064e3b"/>
+                        <circle cx="60" cy="42" r="4" fill="#064e3b"/>
+                        <ellipse cx="77" cy="69" rx="27" ry="22" fill="url(#wcWhite)"/>
+                        <path d="M93,86 L102,96 L85,90 Z" fill="#d1fae5"/>
+                        <circle cx="68" cy="65" r="3.4" fill="#065f46"/>
+                        <circle cx="86" cy="65" r="3.4" fill="#065f46"/>
+                    </svg>
+                `
+            },
+            {
+                id: 3,
+                shortTitle: "Pan Baidu",
+                name: "Pan Baidu Account",
+                basePrice: 20,
+                rimGradient: "linear-gradient(90deg, transparent, #60a5fa, transparent)",
+                cardGlow: "from-indigo-500/20 via-blue-600/10 to-transparent",
+                btnClass: "from-blue-500 to-indigo-600 hover:from-blue-400 hover:to-indigo-500 shadow-blue-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]">
+                        <defs>
+                            <linearGradient id="bdBlue" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#60a5fa"/>
+                                <stop offset="100%" stop-color="#1d4ed8"/>
+                            </linearGradient>
+                            <linearGradient id="bdRed" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#fb7185"/>
+                                <stop offset="100%" stop-color="#dc2626"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M32,78 C16,78 14,56 30,50 C28,32 48,20 62,32 C74,16 98,24 94,44 C108,46 108,70 92,76 C88,80 50,82 32,78 Z" fill="url(#bdBlue)"/>
+                        <path d="M56,76 C68,82 86,78 90,62 C92,50 80,44 68,50 C54,56 48,70 56,76 Z" fill="url(#bdRed)"/>
+                        <path d="M60,40 V60 M51,51 L60,60 L69,51" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    </svg>
+                `
+            },
+            {
+                id: 4,
+                shortTitle: "NetEase",
+                name: "NetEase Chinese Account",
+                basePrice: 15,
+                rimGradient: "linear-gradient(90deg, transparent, #fb7185, transparent)",
+                cardGlow: "from-rose-500/20 via-red-600/10 to-transparent",
+                btnClass: "from-rose-500 to-red-600 hover:from-rose-400 hover:to-red-500 shadow-rose-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.55)]">
+                        <defs>
+                            <linearGradient id="neGold" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#fde68a"/>
+                                <stop offset="100%" stop-color="#d97706"/>
+                            </linearGradient>
+                            <linearGradient id="neRed" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#fb7185"/>
+                                <stop offset="100%" stop-color="#be123c"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="28" y="42" width="12" height="24" rx="6" fill="url(#neRed)"/>
+                        <rect x="80" y="42" width="12" height="24" rx="6" fill="url(#neRed)"/>
+                        <path d="M60,18 L72,30 L84,22 L80,44 H40 L36,22 L48,30 Z" fill="url(#neGold)"/>
+                        <circle cx="60" cy="52" r="24" fill="url(#neGold)"/>
+                        <rect x="44" y="45" width="32" height="14" rx="7" fill="#1e293b"/>
+                        <circle cx="53" cy="52" r="3.5" fill="#fde047"/>
+                        <circle cx="67" cy="52" r="3.5" fill="#fde047"/>
+                        <rect x="44" y="74" width="32" height="22" rx="9" fill="url(#neRed)"/>
+                        <rect x="50" y="92" width="8" height="12" rx="4" fill="#d97706"/>
+                        <rect x="62" y="92" width="8" height="12" rx="4" fill="#d97706"/>
+                    </svg>
+                `
+            },
+            {
+                id: 5,
+                shortTitle: "Weibo",
+                name: "Weibo Verified Account",
+                basePrice: 15,
+                rimGradient: "linear-gradient(90deg, transparent, #fbbf24, transparent)",
+                cardGlow: "from-amber-500/20 via-orange-600/10 to-transparent",
+                btnClass: "from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 shadow-amber-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]">
+                        <defs>
+                            <linearGradient id="wbOrange" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#fbbf24"/>
+                                <stop offset="100%" stop-color="#ea580c"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M58,28 C72,18 90,24 96,38" fill="none" stroke="#f59e0b" stroke-width="5.5" stroke-linecap="round"/>
+                        <path d="M64,39 C72,33 82,36 86,44" fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+                        <ellipse cx="56" cy="68" rx="38" ry="26" fill="url(#wbOrange)"/>
+                        <ellipse cx="54" cy="69" rx="19" ry="15" fill="#fff"/>
+                        <circle cx="54" cy="69" r="9.5" fill="#0f172a"/>
+                        <circle cx="58" cy="65" r="3.2" fill="#fff"/>
+                    </svg>
+                `
+            },
+            {
+                id: 6,
+                shortTitle: "QQ QR Scan",
+                name: "QQ Verification Scan (Own Number)",
+                basePrice: 40,
+                rimGradient: "linear-gradient(90deg, transparent, #22d3ee, transparent)",
+                cardGlow: "from-cyan-500/20 via-sky-600/10 to-transparent",
+                btnClass: "from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 shadow-cyan-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]">
+                        <rect x="24" y="24" width="72" height="72" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-width="4"/>
+                        <rect x="36" y="36" width="16" height="16" rx="3" fill="#38bdf8"/>
+                        <rect x="68" y="36" width="16" height="16" rx="3" fill="#38bdf8"/>
+                        <rect x="36" y="68" width="16" height="16" rx="3" fill="#38bdf8"/>
+                        <rect x="68" y="68" width="16" height="16" rx="3" fill="none" stroke="#38bdf8" stroke-width="4"/>
+                        <rect x="55" y="55" width="10" height="10" rx="2" fill="#22d3ee"/>
+                        <line x1="20" y1="60" x2="100" y2="60" stroke="#f43f5e" stroke-width="3.5" stroke-linecap="round" class="scan-laser"/>
+                    </svg>
+                `
+            },
+            {
+                id: 7,
+                shortTitle: "WeChat Scan",
+                name: "WeChat Verification QR Scan",
+                basePrice: 20,
+                rimGradient: "linear-gradient(90deg, transparent, #10b981, transparent)",
+                cardGlow: "from-green-500/20 via-emerald-600/10 to-transparent",
+                btnClass: "from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 shadow-emerald-500/25",
+                logoSvg: `
+                    <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]">
+                        <rect x="34" y="18" width="52" height="84" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="4"/>
+                        <rect x="40" y="26" width="40" height="58" rx="4" fill="#1e293b"/>
+                        <path d="M60,36 L75,42 V56 C75,67 60,74 60,74 C60,74 45,67 45,56 V42 Z" fill="#10b981"/>
+                        <path d="M53,55 L58,60 L68,49" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="60" cy="93" r="4" fill="#64748b"/>
+                    </svg>
+                `
+            }
+        ];
+
+        function getRandomDiscount(min = 15, max = 20) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+
+            products.forEach((item, index) => {
+                const discountPercent = getRandomDiscount(15, 20);
+                // Clean whole-dollar rounding (no cents)
+                const discountedPrice = Math.round(item.basePrice * (1 - discountPercent / 100));
+
+                const message = encodeURIComponent(`Hello! I want to buy from ${SITE_DOMAIN}: ${item.name} for $${discountedPrice} USDT.`);
+                const telegramUrl = `https://t.me/${TELEGRAM_USERNAME}?text=${message}`;
+
+                // Center the 7th card nicely on 2-column mobile screens
+                const mobileSpanClass = index === 6 ? "col-span-2 max-w-[200px] mx-auto w-full lg:col-span-1 lg:max-w-none lg:mx-0" : "";
+
+                const card = document.createElement('div');
+                card.className = `glass-card rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 flex flex-col justify-between relative overflow-hidden min-h-[290px] sm:min-h-[370px] lg:w-[208px] xl:w-[216px] ${mobileSpanClass}`;
+                card.innerHTML = `
+                    <!-- Top neon rim highlight -->
+                    <div class="card-rim" style="background: ${item.rimGradient};"></div>
+                    <!-- Inner radial color glow -->
+                    <div class="absolute inset-0 bg-gradient-to-b ${item.cardGlow} pointer-events-none"></div>
+
+                    <div class="relative z-10 flex flex-col items-center text-center h-full justify-between">
+                        <!-- Top Badges -->
+                        <div class="w-full flex items-center justify-between gap-1 mb-2">
+                            <span class="px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-extrabold tracking-wider bg-slate-950/70 text-emerald-400 border border-emerald-500/20">
+                                INSTANT
+                            </span>
+                            <span class="px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-extrabold bg-rose-500 text-white shadow">
+                                -${discountPercent}% OFF
+                            </span>
+                        </div>
+
+                        <!-- Title -->
+                        <div class="mb-1">
+                            <h2 class="font-extrabold text-sm sm:text-base text-white tracking-tight">${item.shortTitle}</h2>
+                            <p class="text-[10px] sm:text-[11px] text-slate-400 leading-tight mt-0.5 line-clamp-2 min-h-[26px]">${item.name}</p>
+                        </div>
+
+                        <!-- 3D Volumetric Character / Logo -->
+                        <div class="w-20 h-20 sm:w-28 sm:h-28 my-2 sm:my-3 flex items-center justify-center animate-float-3d">
+                            ${item.logoSvg}
+                        </div>
+
+                        <!-- Price (Whole Dollar Only) -->
+                        <div class="flex items-baseline justify-center gap-1.5 mb-3">
+                            <span class="text-xl sm:text-2xl font-black text-white">$${discountedPrice}</span>
+                            <span class="text-xs text-slate-500 line-through">$${item.basePrice}</span>
+                            <span class="text-[9px] sm:text-[10px] font-bold text-emerald-400">USDT</span>
+                        </div>
+
+                        <!-- Pill BUY Button -->
+                        <a href="${telegramUrl}" target="_blank" rel="noopener noreferrer"
+                           class="w-full py-2 sm:py-2.5 rounded-full bg-gradient-to-r ${item.btnClass} text-white text-xs font-extrabold tracking-widest uppercase shadow-lg transition transform active:scale-95 flex items-center justify-center gap-1.5">
+                            BUY
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            // Enable interactive 3D mouse tilt only on PC / desktop pointers
+            if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+                document.querySelectorAll('.glass-card').forEach((card) => {
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        const rotateX = ((rect.height / 2) - y) / 14;
+                        const rotateY = (x - (rect.width / 2)) / 14;
+                        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+                    });
+                    card.addEventListener('mouseleave', () => {
+                        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+                    });
+                });
+            }
+        }
+
+        renderProducts();
+    </script>
+</body>
+</html>
+
+```

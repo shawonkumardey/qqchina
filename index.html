@@ -1,5 +1,3 @@
-I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header emblem, and footer branding from **CN Digital Hub** to **qqchina.cv** across your entire store.
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -96,10 +94,8 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
 </head>
 <body class="min-h-screen flex flex-col justify-between mesh-gradient relative">
 
-    <!-- Top ambient glow -->
     <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[360px] bg-gradient-to-b from-sky-500/12 to-transparent blur-[120px] pointer-events-none"></div>
 
-    <!-- Clean Minimalist Header -->
     <header class="border-b border-slate-800/70 bg-slate-950/60 sticky top-0 z-50 backdrop-blur-xl">
         <div class="max-w-6xl mx-auto px-4 py-4 flex items-center">
             <a href="https://qqchina.cv" class="flex items-center space-x-3 group">
@@ -115,20 +111,13 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
         </div>
     </header>
 
-    <!-- Products Showcase -->
     <main class="max-w-6xl mx-auto px-3 sm:px-4 py-8 sm:py-12 flex-grow w-full relative z-10">
-        <!-- Adaptive Layout: 2-column mobile grid / Centered 5-over-2 PC showcase -->
-        <div id="product-grid" class="grid grid-cols-2 gap-3 sm:gap-5 lg:flex lg:flex-wrap lg:justify-center lg:gap-5">
-            <!-- Populated by JavaScript -->
-        </div>
+        <div id="product-grid" class="grid grid-cols-2 gap-3 sm:gap-5 lg:flex lg:flex-wrap lg:justify-center lg:gap-5"></div>
     </main>
 
-    <!-- Footer with Official Coin Icons (No Network Parentheses) & Contact Telegram -->
     <footer class="border-t border-slate-800/80 bg-slate-950/60 backdrop-blur-xl py-7 px-4 relative z-10">
         <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-5">
-            <!-- Coin Badges -->
             <div class="flex flex-wrap items-center justify-center gap-2.5">
-                <!-- USDT -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#26A17B"/>
@@ -137,7 +126,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     USDT
                 </span>
 
-                <!-- USDC -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#2775CA"/>
@@ -146,7 +134,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     USDC
                 </span>
 
-                <!-- Bitcoin -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#F7931A"/>
@@ -155,7 +142,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     Bitcoin
                 </span>
 
-                <!-- Ethereum -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#627EEA"/>
@@ -169,7 +155,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     Ethereum
                 </span>
 
-                <!-- Litecoin -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#345D9D"/>
@@ -178,7 +163,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     Litecoin
                 </span>
 
-                <!-- Tron -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#EF0027"/>
@@ -187,7 +171,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                     Tron
                 </span>
 
-                <!-- BNB -->
                 <span class="pay-badge">
                     <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0">
                         <circle cx="16" cy="16" r="16" fill="#F3BA2F"/>
@@ -197,7 +180,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                 </span>
             </div>
 
-            <!-- Brand Copyright & Contact Telegram Button -->
             <div class="flex items-center gap-4 shrink-0">
                 <span class="text-xs text-slate-500 font-semibold">© 2026 qqchina.cv</span>
                 <a href="https://t.me/ResidentialHost" target="_blank" rel="noopener noreferrer"
@@ -420,25 +402,20 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
 
             products.forEach((item, index) => {
                 const discountPercent = getRandomDiscount(15, 20);
-                // Clean whole-dollar rounding (no cents)
                 const discountedPrice = Math.round(item.basePrice * (1 - discountPercent / 100));
 
                 const message = encodeURIComponent(`Hello! I want to buy from ${SITE_DOMAIN}: ${item.name} for $${discountedPrice} USDT.`);
                 const telegramUrl = `https://t.me/${TELEGRAM_USERNAME}?text=${message}`;
 
-                // Center the 7th card nicely on 2-column mobile screens
                 const mobileSpanClass = index === 6 ? "col-span-2 max-w-[200px] mx-auto w-full lg:col-span-1 lg:max-w-none lg:mx-0" : "";
 
                 const card = document.createElement('div');
                 card.className = `glass-card rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 flex flex-col justify-between relative overflow-hidden min-h-[290px] sm:min-h-[370px] lg:w-[208px] xl:w-[216px] ${mobileSpanClass}`;
                 card.innerHTML = `
-                    <!-- Top neon rim highlight -->
                     <div class="card-rim" style="background: ${item.rimGradient};"></div>
-                    <!-- Inner radial color glow -->
                     <div class="absolute inset-0 bg-gradient-to-b ${item.cardGlow} pointer-events-none"></div>
 
                     <div class="relative z-10 flex flex-col items-center text-center h-full justify-between">
-                        <!-- Top Badges -->
                         <div class="w-full flex items-center justify-between gap-1 mb-2">
                             <span class="px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-extrabold tracking-wider bg-slate-950/70 text-emerald-400 border border-emerald-500/20">
                                 INSTANT
@@ -448,25 +425,21 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                             </span>
                         </div>
 
-                        <!-- Title -->
                         <div class="mb-1">
                             <h2 class="font-extrabold text-sm sm:text-base text-white tracking-tight">${item.shortTitle}</h2>
                             <p class="text-[10px] sm:text-[11px] text-slate-400 leading-tight mt-0.5 line-clamp-2 min-h-[26px]">${item.name}</p>
                         </div>
 
-                        <!-- 3D Volumetric Character / Logo -->
                         <div class="w-20 h-20 sm:w-28 sm:h-28 my-2 sm:my-3 flex items-center justify-center animate-float-3d">
                             ${item.logoSvg}
                         </div>
 
-                        <!-- Price (Whole Dollar Only) -->
                         <div class="flex items-baseline justify-center gap-1.5 mb-3">
                             <span class="text-xl sm:text-2xl font-black text-white">$${discountedPrice}</span>
                             <span class="text-xs text-slate-500 line-through">$${item.basePrice}</span>
                             <span class="text-[9px] sm:text-[10px] font-bold text-emerald-400">USDT</span>
                         </div>
 
-                        <!-- Pill BUY Button -->
                         <a href="${telegramUrl}" target="_blank" rel="noopener noreferrer"
                            class="w-full py-2 sm:py-2.5 rounded-full bg-gradient-to-r ${item.btnClass} text-white text-xs font-extrabold tracking-widest uppercase shadow-lg transition transform active:scale-95 flex items-center justify-center gap-1.5">
                             BUY
@@ -476,7 +449,6 @@ I have updated the brand name, page `<title>`, SEO/Open Graph meta tags, header 
                 grid.appendChild(card);
             });
 
-            // Enable interactive 3D mouse tilt only on PC / desktop pointers
             if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
                 document.querySelectorAll('.glass-card').forEach((card) => {
                     card.addEventListener('mousemove', (e) => {
